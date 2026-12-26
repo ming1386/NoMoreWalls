@@ -5,6 +5,7 @@ hysteria2://2c366360-0333-4738-9423-6d5b378e3594@108.181.9.242:443?insecure=1&sn
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#8%7C%40OutlineReleasedKey%20%233
 hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?insecure=0&sni=fiproxy1.lockdwn.com&obfs=salamander&obfs-password=uw9b2qq5rx#8%7CTelegram%3A%40v2rayng3
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?insecure=0&sni=dash.mahdighofran.xyz&obfs=salamander&obfs-password=ovhugc2itg9w5jyx#8%7C%40EXPRESSVPN_420
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.251.208.165:443?insecure=1&sni=www.bing.com#8%7CSG-%40VPNine1
 hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444?insecure=1&sni=www.lovelive-anime.jp#8%7C%F0%9F%9A%B9100%40v2ray_configs_pools
 hysteria2://KevinZakarian@179.61.132.96:8443?insecure=1&sni=179.61.132.96&obfs=salamander&obfs-password=KevinZakarian#8%7C%2B%40Azarakhsh_Proxy%2B
 hysteria2://VPNJEy@179.61.138.145:36264?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#8%7CTelegram%40vpnjey
